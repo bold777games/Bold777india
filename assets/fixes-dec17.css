@@ -1,0 +1,72 @@
+/* December 17 targeted refinement. Scope changes to marked sections only. */
+/* Consistent site hero aesthetic based on Home: pale blue-white with purple accent. */
+.br-about-main .br-hero, .pay-page .pay-hero, .case-page .cs-hero{
+  background:radial-gradient(circle at 83% 5%,rgba(124,58,237,.14),transparent 34%),linear-gradient(115deg,#eff6ff 0%,#f8fafc 61%,#f3edff 100%)!important;
+  color:#0f172a!important;border-bottom:1px solid #e2e8f0;
+}
+.br-about-main .br-hero:after,.pay-page .pay-hero:after{background:linear-gradient(90deg,transparent,#2563eb,#7c3aed,transparent)!important}
+.br-about-main .br-hero h1,.br-about-main .br-hero h1 span,.pay-page .pay-hero h1,.case-page .cs-hero h1{color:#0f172a!important}
+.br-about-main .br-hero .br-hero-copy>p,.pay-page .pay-hero p,.case-page .cs-hero p{color:#475569!important}
+.br-about-main .br-hero .br-eyebrow,.pay-page .pay-hero .eyebrow,.case-page .cs-hero .cs-eyebrow{color:#2563eb!important}
+.br-about-main .br-hero .br-eyebrow:before,.pay-page .pay-hero .eyebrow:before,.case-page .cs-hero .cs-eyebrow:before{background:#2563eb!important}
+.br-about-main .br-hero-pills span,.pay-page .pay-tags span,.case-page .cs-hero-tags span{background:#fff!important;color:#334155!important;border:1px solid #dbe4ff!important}
+.br-about-main .br-hero .br-btn.primary,.pay-page .pay-hero .button.gold,.case-page .cs-hero .button.gold{background:linear-gradient(115deg,#2563eb,#7c3aed)!important;color:#fff!important;box-shadow:0 10px 24px rgba(37,99,235,.19)!important}
+.br-about-main .br-hero .br-btn.secondary,.pay-page .pay-hero .button.outline,.case-page .cs-hero .button.outline{background:#fff!important;color:#1d4ed8!important;border:1px solid #c7d2fe!important}
+.br-about-main .br-hero .br-btn.primary:hover,.pay-page .pay-hero .button.gold:hover,.case-page .cs-hero .button.gold:hover{filter:brightness(.96)}
+.br-about-main .br-hero .br-btn.secondary:hover,.pay-page .pay-hero .button.outline:hover,.case-page .cs-hero .button.outline:hover{background:#eff6ff!important;color:#1e40af!important}
+.br-about-main .br-hero .br-float-chip{background:#fff;color:#0f172a}
+.pay-page .pay-hero-side .mini{background:#fff!important;border-color:#dbe4ff!important}
+.pay-page .pay-hero-side .mini strong{color:#0f172a!important}
+.pay-page .pay-hero-side .mini span{color:#475569!important}
+.case-page .cs-hero .cs-layout{align-items:center}
+.case-page .cs-hero .cs-hero-art img{border:1px solid #dbe4ff;box-shadow:0 20px 48px rgba(15,23,42,.13)}
+/* Game imagery: different scene per game, no overlapping badges or long skinny crops. */
+.games-rework .ng-hero-visual>img{aspect-ratio:1.48!important;object-fit:cover;object-position:center}
+.games-rework .ng-hero-visual{max-width:580px;align-self:center}
+.games-rework .ng-game-card>img{height:206px;object-fit:cover;object-position:center}
+.games-rework .ng-game-card>div{padding:20px 22px}
+.games-rework .ng-feature-banner .ng-visual{min-width:0;overflow:hidden;border-radius:24px}
+.games-rework .ng-feature-banner .ng-visual img{aspect-ratio:1.65!important;object-fit:cover;object-position:center;width:100%;display:block}
+.games-rework .ng-game-grid{align-items:stretch}
+.games-rework .ng-game-card a{display:none!important}
+/* Platform promotional image fills its visual pane without empty white bars. */
+.platform-showcase-band{align-items:stretch!important}
+.platform-showcase-band .platform-media-pane{height:auto;min-height:320px!important;overflow:hidden;position:relative;background:#0b1432!important;padding:0!important}
+.platform-showcase-band .platform-media-pane img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-height:100%!important;max-height:none!important;display:block!important;object-fit:cover!important;object-position:center!important}
+/* Bonus: hero cards and banner are balanced and don't inherit the generic hero grid proportions. */
+.bonus-page .hero.inner .container.bonus-hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,.94fr)!important;gap:32px!important;align-items:center!important;min-height:auto!important}
+.bonus-page .hero .hero-copy{padding:52px 0!important}
+.bonus-page .hero h1{font-size:clamp(2.15rem,3.5vw,3.65rem)!important;line-height:1.12!important;margin-bottom:16px}
+.bonus-page .hero .hero-copy>p:not(.eyebrow){font-size:1rem!important;line-height:1.73!important}
+.bonus-page .bonus-hero-card{height:auto!important;min-height:0!important;padding:18px!important;gap:12px!important}
+.bonus-page .bonus-hero-image img{height:190px!important;object-fit:cover!important}
+.bonus-page .bonus-highlight{padding:12px 14px!important;gap:12px!important}
+.bonus-page .bonus-highlight p{font-size:.83rem!important;line-height:1.5!important}
+.bonus-page .bonus-highlight h3{font-size:.97rem!important}
+.bonus-page #bonus-overview .bonus-overview-grid{display:block!important}
+.bonus-page #bonus-overview .bonus-facts{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:18px}
+.bonus-page #bonus-overview .bonus-fact-card{padding:23px}
+.bonus-page #bonus-overview .bonus-fact-card p{font-size:.93rem;line-height:1.68}
+.bonus-page .loyalty-banner{background:linear-gradient(120deg,#0b1432,#152861 59%,#24245d)!important;min-height:0!important}
+.bonus-page .loyalty-banner::after{display:none!important}
+.bonus-page .loyalty-banner-content{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)!important;gap:32px!important;align-items:start!important;padding:44px!important}
+.bonus-page .loyalty-benefits div{background:rgba(255,255,255,.09)!important;border-color:rgba(255,255,255,.18)!important}
+.bonus-page .loyalty-banner h2,.bonus-page .loyalty-banner h3{color:#fff!important}
+/* Strong heading and paragraph contrast in content cards. */
+.bonus-page .bonus-fact-card h3,.games-rework .ng-game-card h3,.case-page .cs-section .cs-story h3{color:#0f172a!important}
+.bonus-page .bonus-fact-card p,.games-rework .ng-game-card p,.case-page .cs-section .cs-story p{color:#475569!important}
+@media(max-width:1100px){
+ .bonus-page #bonus-overview .bonus-facts{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:900px){
+ .bonus-page .hero.inner .container.bonus-hero-grid{grid-template-columns:1fr!important}
+ .bonus-page .loyalty-banner-content{grid-template-columns:1fr!important}
+ .platform-showcase-band .platform-media-pane{min-height:290px!important}
+}
+@media(max-width:640px){
+ .bonus-page #bonus-overview .bonus-facts{grid-template-columns:1fr!important}
+ .bonus-page .hero h1{font-size:2.2rem!important}
+ .bonus-page .loyalty-banner-content{padding:26px!important}
+ .games-rework .ng-hero-visual>img{aspect-ratio:1.4!important}
+ .platform-showcase-band .platform-media-pane{min-height:230px!important}
+}
