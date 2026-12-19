@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>BOLD777 Platform – Explore Online Gaming on Your Device</title>
+<meta content="Explore the BOLD777 platform, discover gaming categories, browse device-friendly features and learn more about available entertainment options and platform information." name="description"/>
+<meta content="#080d23" name="theme-color"/>
+<link href="https://bold777.com/platform" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="BOLD777 Platform – Explore Online Gaming on Your Device" property="og:title"/>
+<meta content="Discover platform features, gaming categories, mobile accessibility and responsible gaming information across the BOLD777 experience." property="og:description"/>
+<meta content="https://bold777.com/platform" property="og:url"/>
+<meta content="https://bold777.com/assets/platform.webp" property="og:image"/>
+<link href="assets/styles.css" rel="stylesheet"/>
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<style>
+    .platform-hero-refined{background:radial-gradient(circle at 84% 16%,rgba(255,191,36,.14),transparent 34%),linear-gradient(125deg,#fff,#f8f9fc 60%,#fffaf0)}
+    .platform-hero-grid{min-height:unset!important;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr)!important;gap:42px!important;align-items:center!important;padding:26px 0 10px}
+    .platform-hero-refined .hero-copy{padding:54px 0 34px}
+    .platform-hero-refined h1{font-size:clamp(2.5rem,4.3vw,4.4rem);line-height:1.08;max-width:700px;color:#0f172a}
+    .platform-hero-refined p{color:#475569;font-size:1.02rem;line-height:1.82;max-width:620px}
+    .platform-hero-side{display:grid;gap:18px;align-self:stretch}
+    .platform-hero-refined .hero-art{width:100%;height:320px;max-height:none;aspect-ratio:auto;object-fit:cover;object-position:center;border-radius:26px;border:1px solid #dfe4ef;box-shadow:0 20px 48px rgba(15,23,42,.10);background:#fff}
+    .platform-hero-panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .platform-hero-panel .panel-item{background:#fff;border:1px solid #dfe4ef;border-radius:18px;padding:16px 16px 15px;box-shadow:0 10px 22px rgba(15,23,42,.06);min-height:132px}
+    .platform-hero-panel .panel-icon{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:12px;background:#fff8e8;color:#0d1539;font-size:1rem;margin-bottom:10px}
+    .platform-hero-panel .panel-item strong{display:block;font-family:Outfit,Arial,sans-serif;font-size:1rem;line-height:1.25;color:#0f172a;margin-bottom:6px}
+    .platform-hero-panel .panel-item small{display:block;font-size:.88rem;line-height:1.58;color:#475569}
+    .platform-image-banner{padding-top:34px}
+    .platform-showcase-band{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);align-items:stretch;gap:26px;background:linear-gradient(120deg,#fff,#f8f9fc);padding:24px}
+    .platform-media-pane{min-height:330px;border-radius:24px;overflow:hidden;border:1px solid #dfe4ef;box-shadow:0 14px 34px rgba(15,23,42,.08);background:#fff}
+    .platform-media-pane img{width:100%;height:100%;object-fit:cover;display:block}
+    .platform-showcase-band .banner-copy{padding:12px 6px 12px 2px;display:flex;flex-direction:column;justify-content:center}
+    .platform-showcase-band .banner-copy p{color:#475569;font-size:1.03rem;line-height:1.82}
+    .platform-feature-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+    .platform-feature-card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;box-shadow:0 10px 26px rgba(15,23,42,.06)}
+    .platform-feature-card .icon-box{margin-bottom:16px}
+    .platform-feature-card h3{font-size:1.08rem;margin-bottom:9px;color:#0f172a}
+    .platform-feature-card p{font-size:.94rem;line-height:1.75;margin-bottom:0;color:#475569}
+    .platform-highlight-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+    .platform-highlight-card{background:#fff;border:1px solid #e2e8f0;border-radius:24px;padding:28px;box-shadow:0 12px 28px rgba(15,23,42,.06)}
+    .platform-highlight-card h3{margin-bottom:14px;color:#0f172a}
+    .platform-highlight-card ul{list-style:none;padding:0;margin:0;display:grid;gap:11px}
+    .platform-highlight-card li{position:relative;padding-left:26px;color:#475569;line-height:1.7}
+    .platform-highlight-card li::before{content:"✓";position:absolute;left:0;top:0;color:#d5960c;font-weight:900}
+    .platform-banner{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center;background:linear-gradient(135deg,#ffffff,#f7f8fc 58%,#fffaf0);border:1px solid #e2e8f0;border-radius:28px;padding:26px;box-shadow:0 16px 34px rgba(15,23,42,.06)}
+    .platform-banner.reverse{grid-template-columns:.95fr 1.05fr}
+    .platform-banner img{width:100%;height:100%;min-height:300px;object-fit:cover;border-radius:24px;border:1px solid #e2e8f0;box-shadow:0 18px 38px rgba(15,23,42,.1)}
+    .platform-banner p{color:#475569;line-height:1.82}
+    .platform-longcopy{max-width:980px;margin:0 auto}
+    .platform-longcopy h3{margin:24px 0 10px;font-size:1.42rem;color:#0f172a}
+    .platform-longcopy p{font-size:1rem;line-height:1.92;color:#475569}
+    .platform-principles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}
+    .platform-principles .pill-card{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:20px;text-align:center;box-shadow:0 8px 22px rgba(15,23,42,.05)}
+    .platform-principles .pill-card strong{display:block;font-family:Outfit,Arial,sans-serif;color:#0f172a}
+    .platform-start-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .platform-start-grid .step{height:100%}
+    .platform-categories-table{width:100%;border-collapse:separate;border-spacing:0;margin-top:22px;border:1px solid #e2e8f0;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 12px 28px rgba(15,23,42,.06)}
+    .platform-categories-table th,.platform-categories-table td{padding:17px 18px;text-align:left;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+    .platform-categories-table th{background:#fff8e8;color:#0f172a;font-family:Outfit,Arial,sans-serif;font-size:.96rem}
+    .platform-categories-table tr:last-child td{border-bottom:0}
+    .platform-reasons-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+    .platform-reason{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;box-shadow:0 10px 24px rgba(15,23,42,.05)}
+    .platform-reason h3{margin-bottom:10px;font-size:1.12rem;color:#0f172a}
+    .platform-reason p{color:#475569;line-height:1.72}
+    .providers-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:start}
+    .provider-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .provider-card{background:#fff;border:1px solid #e2e8f0;border-radius:20px;padding:20px;box-shadow:0 10px 24px rgba(15,23,42,.05)}
+    .provider-card .provider-badge{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;background:#fff8e8;color:#0d1539;font-weight:800;padding:8px 12px;font-size:.82rem;margin-bottom:12px}
+    .provider-card p{margin-bottom:0;font-size:.94rem;line-height:1.72;color:#475569}
+    .provider-checks{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+    .provider-checks li{position:relative;padding-left:28px;color:#475569;line-height:1.7}
+    .provider-checks li::before{content:"✓";position:absolute;left:0;top:0;color:#d5960c;font-weight:900}
+    .platform-final-note{margin-top:22px}
+    @media(max-width:1080px){
+      .platform-feature-grid,.platform-reasons-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .platform-principles{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .provider-list{grid-template-columns:1fr 1fr}
+      .platform-hero-grid{grid-template-columns:1fr!important}
+      .platform-hero-refined .hero-copy{padding-bottom:0}
+      .platform-hero-side{max-width:760px}
+    }
+    @media(max-width:920px){
+      .platform-showcase-band,.platform-banner,.platform-banner.reverse,.providers-wrap{grid-template-columns:1fr;display:grid}
+      .platform-highlight-grid,.platform-start-grid{grid-template-columns:1fr}
+      .platform-showcase-band .banner-copy{padding:0}
+      .platform-media-pane{min-height:270px}
+    }
+    @media(max-width:640px){
+      .platform-feature-grid,.platform-reasons-grid,.provider-list,.platform-principles,.platform-hero-panel{grid-template-columns:1fr}
+      .platform-categories-table th,.platform-categories-table td{padding:14px}
+      .platform-longcopy h3{font-size:1.25rem}
+      .platform-hero-refined .hero-art{height:240px}
+      .platform-media-pane{min-height:220px}
+    }
+
+    /* platform page final fixes */
+    .platform-hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,.94fr)!important;gap:34px!important}
+    .platform-hero-side{grid-template-rows:auto auto;align-content:start}
+    .platform-hero-refined .hero-art{height:300px;display:block}
+    .platform-hero-panel .panel-item{min-height:146px}
+    .platform-showcase-band{padding:26px 30px}
+    .platform-media-pane{display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#fff,#f7f8fc)}
+    .platform-media-pane img{height:320px;object-fit:cover}
+    .promo-panel{background:linear-gradient(110deg,#0b1432,#172762)!important;color:#fff!important;border:1px solid rgba(255,255,255,.08)!important;box-shadow:0 16px 36px rgba(15,23,42,.18)!important}
+    .promo-panel .eyebrow{color:#ffd770!important}
+    .promo-panel .eyebrow::before{background:#ffbf24!important}
+    .promo-panel h2{color:#fff!important}
+    .promo-panel p{color:#d9e6ff!important}
+    .promo-panel .button.outline{color:#fff!important;background:rgba(255,255,255,.04)!important;border-color:#9eb6ef!important}
+    .promo-panel .button.gold{background:linear-gradient(125deg,#fff09d,#ffbb24)!important;color:#0c1431!important;box-shadow:0 12px 24px rgba(255,191,36,.25)!important}
+    .promo-panel .button.gold:hover{background:#fff1b9!important;color:#061128!important}
+    .promo-panel .button.outline:hover{background:#fff!important;color:#0f1b43!important}
+    @media(max-width:920px){.promo-panel{padding:28px}.promo-panel .hero-actions{width:100%}.promo-panel .hero-actions .button{flex:1 1 220px}}
+
+  </style>
+<link href="assets/fixes-dec17.css" rel="stylesheet"/><link href="assets/bold-faq.css" rel="stylesheet"/></head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="topbar"><div class="container"><span>Explore BOLD777 platform information and gaming categories</span><span>Clear information · Convenient browsing · 18+ only</span></div></div>
+<header class="site-header"><div class="container header-inner"><a aria-label="BOLD777 Home" class="brand brand-image" href="index.html"><img alt="BOLD777" height="63" src="assets/bold777-logo.webp" width="146"/></a><button aria-controls="main-navigation" aria-expanded="false" aria-label="Open navigation" class="menu-toggle" type="button">☰</button><nav aria-label="Main navigation" class="primary-nav" id="main-navigation"><a href="index.html">Home</a><a href="about-us.html">About Us</a><a href="new-games.html">New Games</a><a class="active" href="platform.html">Platform</a><a href="payment.html">Payments</a><a href="bonus.html">Bonus</a><a href="case-studies.html">Case Studies</a><a href="faq.html">FAQ</a><a class="mobile-only mobile-auth-link" href="login.html">Login</a><a class="mobile-only mobile-auth-link" href="signup.html">Signup</a></nav><div class="header-auth-actions"><a class="header-auth-button header-login" href="login.html">Login</a><a class="header-auth-button header-signup" href="signup.html">Signup</a></div></div></header>
+<main id="main">
+<section class="hero inner inner-refreshed-hero platform-hero-refined">
+<div class="container platform-hero-grid">
+<div class="hero-copy">
+<p class="eyebrow">Platform overview</p>
+<h1>BOLD777 Platform – Explore Online Gaming on Your Device</h1>
+<p>Welcome to BOLD777, an online gaming destination designed to make exploring digital entertainment simple and convenient.</p>
+<p>Discover available games, explore different gaming categories, and learn about platform features through an organized browsing experience.</p>
+<p>Whether you are accessing the platform through a desktop or mobile device, BOLD777 aims to provide a convenient way to explore its available entertainment options.</p>
+<div class="hero-actions"><a class="button gold" href="index.html">Explore BOLD777 ↗</a><a class="button outline" href="new-games.html">Discover Games →</a></div>
+</div>
+<div class="platform-hero-side">
+<img alt="BOLD777 platform illustration showing gaming categories across mobile and desktop devices" class="hero-art" fetchpriority="high" loading="eager" src="assets/platform.webp"/>
+<div class="platform-hero-panel">
+<div class="panel-item"><span class="panel-icon">🎮</span><strong>Gaming Categories</strong><small>Explore slots, live games, table formats, card-based titles and other digital entertainment sections.</small></div>
+<div class="panel-item"><span class="panel-icon">⭐</span><strong>Featured Games</strong><small>Browse highlighted titles and selected entertainment experiences across the platform.</small></div>
+<div class="panel-item"><span class="panel-icon">📱</span><strong>Mobile Accessibility</strong><small>Enjoy a platform experience designed for supported mobile browsers and devices.</small></div>
+<div class="panel-item"><span class="panel-icon">🛡️</span><strong>Responsible Gaming</strong><small>Learn about informed participation, limits, and user awareness while exploring the platform.</small></div>
+</div>
+</div>
+</div>
+</section>
+<section class="section white platform-image-banner">
+<div class="container">
+<div class="feature-band platform-showcase-band">
+<div class="platform-media-pane"><img alt="BOLD777 platform scene highlighting online gaming experiences across devices" loading="lazy" src="assets/scene-1.webp"/></div>
+<div class="banner-copy">
+<p class="eyebrow">Platform experience</p>
+<h2>Discover the BOLD777 Gaming Experience</h2>
+<p>Explore an engaging online gaming environment with BOLD777. Browse available games, discover different entertainment formats, and find useful information about the platform.</p>
+<p>Enjoy a convenient browsing experience designed to help visitors discover available gaming options.</p>
+<a class="button navy" href="new-games.html">Explore Games ↗</a>
+</div>
+</div>
+</div>
+</section>
+<section class="section light">
+<div class="container">
+<div class="section-head">
+<p class="eyebrow">Platform strengths</p>
+<h2>Key Features of the BOLD777 Platform</h2>
+</div>
+<div class="platform-feature-grid">
+<article class="platform-feature-card"><div class="icon-box">🎮</div><h3>Multiple Gaming Categories</h3><p>Discover different gaming categories through an organized platform interface.</p></article>
+<article class="platform-feature-card"><div class="icon-box">🧭</div><h3>User-Friendly Navigation</h3><p>Explore platform sections and available games through straightforward navigation.</p></article>
+<article class="platform-feature-card"><div class="icon-box">📱</div><h3>Mobile-Friendly Experience</h3><p>Access the website through supported mobile browsers and compatible devices.</p></article>
+<article class="platform-feature-card"><div class="icon-box">⭐</div><h3>Featured Gaming Selection</h3><p>Discover selected gaming experiences highlighted on the platform.</p></article>
+<article class="platform-feature-card"><div class="icon-box">📝</div><h3>Game Information</h3><p>Explore available descriptions, features, and participation requirements.</p></article>
+<article class="platform-feature-card"><div class="icon-box">🌐</div><h3>Convenient Accessibility</h3><p>Browse relevant platform information in an organized digital environment.</p></article>
+<article class="platform-feature-card"><div class="icon-box">🔔</div><h3>Platform Updates</h3><p>Stay informed about available gaming and platform-related updates.</p></article>
+<article class="platform-feature-card"><div class="icon-box">🛡️</div><h3>Responsible Gaming Awareness</h3><p>Learn about responsible participation and the importance of understanding gaming risks.</p></article>
+</div>
+</div>
+</section>
+<section class="section white">
+<div class="container">
+<div class="section-head">
+<p class="eyebrow">Highlights</p>
+<h2>BOLD777 Platform Highlights</h2>
+</div>
+<div class="platform-highlight-grid">
+<article class="platform-highlight-card">
+<h3>Gaming Experience</h3>
+<ul>
+<li>Explore available games.</li>
+<li>Browse featured selections.</li>
+<li>Discover different gaming categories.</li>
+<li>Learn about individual game features.</li>
+</ul>
+</article>
+<article class="platform-highlight-card">
+<h3>Platform Accessibility</h3>
+<ul>
+<li>Desktop browsing.</li>
+<li>Mobile browser compatibility.</li>
+<li>Organized navigation.</li>
+<li>Accessible platform information.</li>
+</ul>
+</article>
+<article class="platform-highlight-card">
+<h3>Game Discovery</h3>
+<ul>
+<li>New game introductions, where available.</li>
+<li>Featured gaming selections.</li>
+<li>Game descriptions.</li>
+<li>Relevant game information.</li>
+</ul>
+</article>
+<article class="platform-highlight-card">
+<h3>User Information</h3>
+<ul>
+<li>Terms and conditions.</li>
+<li>Privacy information.</li>
+<li>Game rules.</li>
+<li>Responsible gaming information.</li>
+</ul>
+</article>
+</div>
+</div>
+</section>
+<section class="section light">
+<div class="container">
+<div class="platform-banner">
+<div>
+<p class="eyebrow">Discover more</p>
+<h2>Explore More with BOLD777</h2>
+<p>Discover an online gaming destination where you can browse available entertainment options and explore different gaming experiences.</p>
+<p>Find relevant information, understand available features, and discover the platform at your convenience.</p>
+<a class="button gold" href="platform.html#why-platform">Explore the Platform ↗</a>
+</div>
+<img alt="BOLD777 platform promotional scene for browsing different games and online entertainment" loading="lazy" src="assets/scene-2.webp"/>
+</div>
+</div>
+</section>
+<section class="section white" id="why-platform">
+<div class="container">
+<div class="section-head">
+<p class="eyebrow">Why BOLD777</p>
+<h2>Why Is the BOLD777 Platform Different?</h2>
+<p>Discover an online gaming platform focused on accessibility and convenience.</p>
+</div>
+<div class="platform-longcopy">
+<p>BOLD777 aims to provide an organized online gaming experience where visitors can explore available entertainment options and access useful platform information.</p>
+<p>We believe a good digital gaming experience should combine convenient navigation, clear information, and responsible participation.</p>
+<h3>A Convenient Gaming Experience</h3>
+<p>Online gaming platforms offer different entertainment formats and features. Finding relevant information about these experiences is an important part of exploring a platform. BOLD777 focuses on making game discovery and platform navigation straightforward.</p>
+<h3>Explore Different Gaming Options</h3>
+<p>Different gaming categories provide different entertainment experiences. Visitors can explore available categories, review individual game descriptions, and learn about the features and rules associated with each game. The available selection may change as the platform develops.</p>
+<h3>Designed for Convenient Access</h3>
+<p>People use different devices to access online entertainment. BOLD777 aims to provide a browsing experience suitable for supported desktop and mobile devices, making platform information easier to access.</p>
+<h3>Clear Platform Information</h3>
+<p>We believe visitors should understand the services and features they are exploring. Important information about available games, platform terms, privacy, and participation requirements should be accessible and understandable.</p>
+<h3>Focus on User Awareness</h3>
+<p>Understanding the risks of online gaming is important. We encourage users to make informed decisions, establish personal limits, and approach entertainment responsibly.</p>
+<h3>Continuous Platform Improvement</h3>
+<p>Digital platforms continue to evolve, and user expectations change over time. BOLD777 aims to improve its browsing experience, platform information, and accessibility as part of its ongoing development.</p>
+<div class="info-note"><strong>Our Approach:</strong> Accessible platform information, convenient navigation, transparent communication, and responsible gaming awareness.</div>
+</div>
+<div class="platform-principles">
+<div class="pill-card"><strong>Accessible platform information</strong></div>
+<div class="pill-card"><strong>Convenient navigation</strong></div>
+<div class="pill-card"><strong>Transparent communication</strong></div>
+<div class="pill-card"><strong>Responsible gaming awareness</strong></div>
+</div>
+</div>
+</section>
+<section class="section light">
+<div class="container">
+<div class="section-head">
+<p class="eyebrow">Start here</p>
+<h2>How to Get Started with BOLD777</h2>
+<p>Explore the platform in three simple steps.</p>
+</div>
+<div class="platform-start-grid">
+<article class="step"><span class="step-number">01</span><h3>Visit BOLD777</h3><p>Open the official BOLD777 website through a supported browser and explore the available platform sections.</p></article>
+<article class="step"><span class="step-number">02</span><h3>Explore Available Games</h3><p>Browse the available gaming categories and review individual game descriptions, rules, and participation requirements.</p></article>
+<article class="step"><span class="step-number">03</span><h3>Make Informed Decisions</h3><p>Understand the platform information, age requirements, and the importance of responsible participation before getting started.</p></article>
+</div>
+</div>
+</section>
+<section class="section white">
+<div class="container">
+<div class="platform-banner reverse">
+<img alt="BOLD777 gaming banner with different entertainment experiences highlighted" loading="lazy" src="assets/scene-3.webp"/>
+<div>
+<p class="eyebrow">Gaming experiences</p>
+<h2>Discover Different Gaming Experiences</h2>
+<p>Explore the entertainment options available on BOLD777 and learn more about different gaming formats.</p>
+<p>Browse available selections, understand their features, and enjoy a convenient platform experience.</p>
+<a class="button navy" href="new-games.html">Explore Games ↗</a>
+</div>
+</div>
+</div>
+</section>
+<section class="section light">
+<div class="container">
+<div class="section-head">
+<p class="eyebrow">Gaming categories</p>
+<h2>Explore Game Categories on BOLD777</h2>
+<p>Discover different types of online games available through the platform.</p>
+</div>
+<div class="table-wrap">
+<table class="platform-categories-table">
+<thead>
+<tr><th>Game Category</th><th>Gaming Experience</th><th>What to Explore</th></tr>
+</thead>
+<tbody>
+<tr><td>Slot Games</td><td>Slot-style entertainment</td><td>Themes and game features</td></tr>
+<tr><td>Live Games</td><td>Live-hosted gaming</td><td>Available live experiences</td></tr>
+<tr><td>Table Games</td><td>Traditional table formats</td><td>Individual game rules</td></tr>
+<tr><td>Card Games</td><td>Card-based entertainment</td><td>Different card formats</td></tr>
+<tr><td>Arcade Games</td><td>Interactive entertainment</td><td>Game features and mechanics</td></tr>
+<tr><td>Featured Games</td><td>Selected platform games</td><td>Featured selections</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section class="section white">
+<div class="container">
+<div class="section-head">
+<p class="eyebrow">More reasons</p>
+<h2>More Reasons to Explore BOLD777</h2>
+<p>A platform experience built around convenience.</p>
+</div>
+<div class="platform-reasons-grid">
+<article class="platform-reason"><h3>Easy Navigation</h3><p>Find relevant platform information and explore available gaming categories through an organized interface.</p></article>
+<article class="platform-reason"><h3>Gaming Variety</h3><p>Discover different gaming formats and entertainment options available on the platform.</p></article>
+<article class="platform-reason"><h3>Device Accessibility</h3><p>Explore the website through supported desktop and mobile browsers.</p></article>
+<article class="platform-reason"><h3>Informed Participation</h3><p>Understand individual game rules, platform terms, and important information before participating.</p></article>
+</div>
+<div class="info-note platform-final-note"><strong>Enjoy Entertainment Responsibly:</strong> Gaming should always remain within personal and financial limits. Make informed decisions and never treat betting as a guaranteed way to earn money.</div>
+</div>
+</section>
+<section class="section light">
+<div class="container">
+<div class="providers-wrap">
+<div>
+<p class="eyebrow">Gaming information</p>
+<h2>Gaming Providers and Available Experiences</h2>
+<p>Online gaming experiences may be developed by different gaming studios and providers. Each provider may offer different gaming formats, features, visual styles, and entertainment experiences.</p>
+<p>BOLD777 visitors should refer to the individual game information and provider details displayed on the platform to learn more about available gaming options.</p>
+<ul class="provider-checks">
+<li>Game provider information.</li>
+<li>Individual game descriptions.</li>
+<li>Gaming category.</li>
+<li>Rules and features.</li>
+<li>Applicable participation requirements.</li>
+</ul>
+</div>
+<div>
+<div class="provider-list">
+<article class="provider-card"><span class="provider-badge">Slot Experiences</span><p>Explore providers known for slot-style games featuring different visual themes, reel mechanics, and bonus features.</p></article>
+<article class="provider-card"><span class="provider-badge">Live Gaming</span><p>Discover live-hosted gaming experiences that may include real-time table formats and streaming-based entertainment.</p></article>
+<article class="provider-card"><span class="provider-badge">Table Formats</span><p>Review providers offering digital table games, traditional rules, and familiar gameplay structures.</p></article>
+<article class="provider-card"><span class="provider-badge">Interactive Titles</span><p>Browse interactive gaming experiences designed around digital mechanics, quick sessions, and engaging formats.</p></article>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section white">
+<div class="container">
+<div class="promo-panel">
+<div>
+<p class="eyebrow">Continue exploring</p>
+<h2>Ready to Explore the BOLD777 Platform?</h2>
+<p>Move from platform information to games, sports, bonuses, and account-related information through the main navigation.</p>
+</div>
+<div class="hero-actions"><a class="button gold" href="new-games.html">Explore Games ↗</a><a class="button outline" href="about-us.html">Learn About BOLD777 →</a></div>
+</div>
+</div>
+</section>
+<section class="bq-section" id="page-faq"><div class="container"><div class="bq-heading"><p class="eyebrow">FREQUENTLY ASKED QUESTIONS</p><h2>BOLD777 Platform - Frequently Asked Questions</h2><p>Explore clear answers about platform and related platform features.</p></div><div class="bq-list"><details class="bq-item"><summary>What is the BOLD777 platform?</summary><p>BOLD777 is an online gaming and entertainment platform offering different categories from one website.</p></details><details class="bq-item"><summary>What features are available on the BOLD777 platform?</summary><p>Available sections may include Sports Book, Exchange, Live Casino, Slot, Fantasy Games, Cricket, Football, Tennis and Horse Racing.</p></details><details class="bq-item"><summary>How easy is it to navigate the BOLD777 platform?</summary><p>Category-based navigation helps visitors browse relevant sections and discover available information.</p></details><details class="bq-item"><summary>Can I access the BOLD777 platform on mobile devices?</summary><p>Yes. The platform can be accessed through compatible smartphone, tablet and desktop web browsers.</p></details><details class="bq-item"><summary>Does the BOLD777 platform provide sports information?</summary><p>The platform displays fixtures and event details across available categories, including Cricket, Football, Tennis and Horse Racing.</p></details><details class="bq-item"><summary>Can I access different gaming categories from one platform?</summary><p>Yes. BOLD777 groups different gaming sections under a single interface.</p></details><details class="bq-item"><summary>How can I create an account on the BOLD777 platform?</summary><p>Select the Register option, follow the current registration instructions and complete any required verification, subject to eligibility requirements.</p></details><details class="bq-item"><summary>How can I get assistance while using the BOLD777 platform?</summary><p>Check the support options currently shown on the platform for help with registration, login and navigation.</p></details></div><div class="bq-more"><a href="faq.html#platform">Explore all FAQs →</a></div></div></section></main>
+<footer class="footer"><div class="container"><div class="footer-grid"><div><a aria-label="BOLD777 Home" class="brand brand-image footer-brand-image" href="index.html"><img alt="BOLD777" height="63" src="assets/bold777-logo.webp" width="146"/></a><p class="footer-intro">BOLD777 is an online gaming platform featuring Sports Book, Cricket, Football, Horse Racing, Live Casino, Slots, and Fantasy Games, all in one place.</p></div><div><h4>Explore</h4><div class="footer-links"><a href="about-us.html">About BOLD777</a><a href="new-games.html">New Games</a><a href="platform.html">Platform Overview</a><a href="case-studies.html">Case Studies</a></div></div><div><h4>Account &amp; Rewards</h4><div class="footer-links"><a href="signup.html">BOLD777 Signup</a><a href="login.html">BOLD777 Login</a><a href="payment.html">Payment Information</a><a href="bonus.html">Bonus Information</a><a href="faq.html">FAQs</a></div></div><div><h4>Information</h4><div class="footer-links"><a href="editorial-policy.html">Editorial Policy</a><a href="responsible-gaming.html">Responsible Gaming</a><a href="privacy-information.html">Privacy Information</a><a href="terms-conditions.html">Terms &amp; Conditions</a><a href="disclaimer.html">Disclaimer</a></div></div></div><aside aria-label="Responsible Gaming" class="footer-responsible-note"><strong>Responsible Gaming</strong><p>BOLD777 promotes responsible gaming. Users must be 18+ and should enjoy gaming responsibly.</p></aside><div class="footer-end"><span>© 2026 BOLD777. All Rights Reserved.</span><span>Play responsibly. 18+ where applicable. <a href="disclaimer.html">Disclaimer</a></span></div></div></footer>
+<script defer="" src="assets/site.js"></script>
+</body>
+</html>
